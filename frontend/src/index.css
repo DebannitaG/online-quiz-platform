@@ -1,0 +1,87 @@
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background: linear-gradient(120deg, #f8fafc, #eef2ff);
+  color: #0f172a;
+  min-height: 100vh;
+}
+
+/* App container */
+.app-container {
+  padding: 40px 20px;
+}
+
+/* Main heading */
+.main-title {
+  text-align: center;
+  font-size: 34px;
+  font-weight: 800;
+  margin-bottom: 30px;
+  color: #1e293b;
+}
+
+/* Quiz list layout */
+.quiz-list {
+  max-width: 900px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+/* Quiz cards */
+.quiz-card {
+  background: white;
+  padding: 22px;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.quiz-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+}
+
+.quiz-card h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+  color: #0f172a;
+}
+
+.quiz-card p {
+  font-size: 14px;
+  color: #64748b;
+  margin-bottom: 14px;
+}
+
+/* Start button */
+.quiz-card button {
+  padding: 10px 16px;
+  background: #6366f1;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.quiz-card button:hover {
+  background: #4f46e5;
+  transform: scale(1.05);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .main-title {
+    font-size: 26px;
+  }
+}
